@@ -62,7 +62,7 @@ table {
     flex-direction: column;
     color:#FFFFFF;
     font-family:'Work Sans', sans-serif;
-    font-weight: 400;
+    font-size: 400;
 }
 .cabecera{
     margin:20px;   
@@ -349,15 +349,15 @@ table {
     font-weight: 700;
     font-size: 1.5rem;
 }
-/*.cursos__container-tabla{
+.cursos__container-tabla{
+    overflow-x: auto;
     overflow-y: scroll;
-}*/
+}
 .cursos__tabla{
     margin: 1rem 0 0 0;
     width: 100%;
     text-align: left;
     font-size: 0.8rem;
-    overflow-y: scroll;
 }
 .cursos__tabla--titulo{
     border-top: 1px solid; 
@@ -485,7 +485,7 @@ legend {
     width: 100%;
     
 }
-span{
+.inscripcion__form--proteccion-negrita{
     font-weight: 700;
 }
 .inscripcion__form--link{
@@ -517,4 +517,58 @@ span{
 .inscripcion__form--boton:hover{
     background-color: #6BDEC8;
     color: #942C0B;
+}
+
+/* lo añado solo para dispositivos móviles  y como prueba pero no lo he realizado sino que lo ha preparado Gemini*/
+@media (max-width: 600px) {
+
+    /* Portada principal: reducimos textos para que no se corten ni desborden */
+    .container__principal--central-taller {
+        font-size: 3.5rem;
+        letter-spacing: -3px;
+    }
+
+    .container__principal--central-modela {
+        font-size: 1rem;
+        letter-spacing: 4px;
+    }
+
+    /* Menú de navegación en columna o más compacto */
+    .cabecera__menu--item {
+        padding: 0 0.6em;
+    }
+
+    /* Contenedores principales a ancho casi completo */
+    .ceramica__principal .container__principal--ceramica,
+    .inscripcion__principal .container__principal--inscripcion,
+    .cursos__principal .container__principal--cursos {
+        margin: 1.5rem 3% 0 3%;
+        padding: 10px;
+    }
+
+    .cursos__articulo--primerpost {
+        margin: 0;
+    }
+
+    /* Formulario de inscripción: pasa a ocupar todo el ancho y a 1 SOLA COLUMNA */
+    .inscripcion__form {
+        max-width: 100%;
+    }
+
+    .inscripcion__form--detalles ul {
+        grid-template-columns: 1fr; /* De 2 columnas pasa a 1 columna */
+        row-gap: 0.6em;
+    }
+/* Listas de definiciones y utensilios en "Qué es la cerámica" con menos sangría */
+    .seccion__articulo--segundopost-lista {
+        margin-left: 1.5em;
+    }
+
+    .seccion__articulo--tercerpost-term {
+        margin-left: 1em;
+    }
+
+    .seccion__articulo--tercerpost-def {
+        margin-left: 2em;
+    }
 }
