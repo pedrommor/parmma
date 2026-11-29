@@ -157,8 +157,8 @@ table {
     
 }
 .ceramica__principal .cabecera__menu--item .cabecera__menu--lista-link[href*=ceramica],
-.cursos__principal .cabecera__cursos .cabecera__menu--lista-link[href*=cursos],
-.inscripcion__principal .cabecera__menu--item .cabecera__menu--lista-link[href*=inscripcion]{
+.cursos__principal .cabecera__cursos .cabecera__menu--lista-link[href^=cursos],
+.inscripcion__principal .cabecera__menu--item .cabecera__menu--lista-link[href^=inscripcion]{
     border-bottom: solid 2px #6BDEC8;
     padding-bottom:5px;
     
@@ -168,8 +168,7 @@ table {
 .ceramica__principal .container__principal--ceramica,
 .inscripcion__principal .container__principal--inscripcion,
 .cursos__principal .container__principal--cursos{
-    margin: 0 15% 0 15%;
-   
+    margin: 0 15% 0 15%;   
     gap:15px;
     padding: 20px;
 }
