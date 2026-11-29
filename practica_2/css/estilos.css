@@ -194,9 +194,7 @@ table {
 .cabecera__ceramica,
 .cabecera__cursos,
 .cabecera__inscripcion
-/*.pie__ceramica,
-.pie__cursos,
-.pie__inscripcion*/{
+{
     
     background-color: #000000;
     color: #FFFFFF;
@@ -239,6 +237,7 @@ table {
     height: auto;
     aspect-ratio: 16/9;
     display: block;
+    border: none;
 }
 .seccion__videocontainer--caption{
     margin-top: 8px;
@@ -350,15 +349,15 @@ table {
     font-weight: 700;
     font-size: 1.5rem;
 }
-.cursos__container-tabla{
+/*.cursos__container-tabla{
     overflow-y: scroll;
-}
+}*/
 .cursos__tabla{
     margin: 1rem 0 0 0;
     width: 100%;
     text-align: left;
     font-size: 0.8rem;
-    
+    overflow-y: scroll;
 }
 .cursos__tabla--titulo{
     border-top: 1px solid; 
