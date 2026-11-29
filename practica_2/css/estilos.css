@@ -62,7 +62,7 @@ table {
     flex-direction: column;
     color:#FFFFFF;
     font-family:'Work Sans', sans-serif;
-    font-size: 400;
+    font-weight: 400;
 }
 .cabecera{
     margin:20px;   
@@ -153,7 +153,7 @@ table {
 
     background-color: #FFFFFF;
     font-family: 'Work Sans', sans-serif;
-    font-size: 400;
+    font-weight: 400;
     
 }
 .ceramica__principal .cabecera__menu--item .cabecera__menu--lista-link[href*=ceramica],
