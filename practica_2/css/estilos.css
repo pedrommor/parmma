@@ -157,8 +157,8 @@ table {
     
 }
 .ceramica__principal .cabecera__menu--item .cabecera__menu--lista-link[href*=ceramica],
-.cursos__principal .cabecera__cursos .cabecera__menu--lista-link[href^=cursos],
-.inscripcion__principal .cabecera__menu--item .cabecera__menu--lista-link[href^=inscripcion]{
+.cursos__principal .cabecera__cursos .cabecera__menu--lista-link[href*=cursos],
+.inscripcion__principal .cabecera__menu--item .cabecera__menu--lista-link[href*=inscripcion]{
     border-bottom: solid 2px #6BDEC8;
     padding-bottom:5px;
     
@@ -225,7 +225,7 @@ table {
     
 }
 .seccion__videocontainer{
-    width: fit-content;
+    
     max-width: 560px;
     width: 100%;  
     height: auto;
