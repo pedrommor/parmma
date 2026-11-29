@@ -421,7 +421,7 @@ legend {
     font-size: 1.3em;
 }
 
-/* Listas limpias y con altura automática */
+
 .inscripcion__form ul {
     list-style-type: none;
     padding: 0.5em 0 0 0;
@@ -481,8 +481,8 @@ legend {
 .inscripcion__form--privacidad{
     font-size: 0.7rem;
     line-height: 1.714em;
-    margin: 0.5em auto 0 auto;
-    max-width: 60%;
+    margin: 0.5em 0 0 0;
+    
     
 }
 span{
