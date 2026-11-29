@@ -389,9 +389,9 @@ td:last-child[colspan]{
     line-height: 1.714em;
     font-family: 'Work Sans', sans-serif;
 }
-.inscripcion__articulo--titulo{
+.inscripcion__form--titulo{
     text-align:initial;
-    margin-left: 25%;
+    margin:2em auto 1em auto;
     font-size: 0.7rem;
 }
 
