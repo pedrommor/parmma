@@ -23,24 +23,24 @@
         <article class="inscripcion__articulo">
             <h3 class="inscripcion__articulo--titulo">Los campos marcados con * son obligatorios</h3>
             <form class="inscripcion__form" method="post" action="#">
-                <fieldset class="form__detalles">
+                <fieldset class="inscripcion__form--detalles">
                     <legend>Detalles de la inscripción</legend>
                 <ul>
                     <li>
                         <label for="name">Nombre<sup>*</sup></label>
-                        <input type="text" id="name" name="name" placeholder="Ej. Tu nombre" autofocus required>
+                        <input type="text" id="name" name="name" autofocus required>
                     </li>
                     <li>
                         <label for="surname">Apellidos<sup>*</sup></label>
-                        <input type="text" id="surname" name="surname" placeholder="Ej. Tus apellidos" autofocus required>
+                        <input type="text" id="surname" name="surname" required>
                     </li>
                     <li>
                         <label for="email">Correo Electrónico<sup>*</sup></label>
-                        <input type="email" id="email" name="email" placeholder="Ej. mail@mail.com" required>
+                        <input type="email" id="email" name="email" required>
                     </li>
                     <li>
                         <label for="tel">Teléfono<sup>*</sup></label>
-                        <input type="tel" id="tel" name="tel" placeholder="666 666 666" pattern="^\s[0-9]{3}\s[0-9]{3}\s[0-9]{3}$" required>
+                        <input type="tel" id="tel" name="tel" pattern="^[0-9]{3}\s[0-9]{3}\s[0-9]{3}$" required>
                     </li>
                     <li>
                         <label for="birthdate">Fecha de nacimiento<sup>*</sup></label>
@@ -59,19 +59,62 @@
                     </li>
                 </ul>   
                 </fieldset>
-                <fieldset class="inscripcion__otras">
+                <fieldset class="inscripcion__form--otras">
                     <legend>Otras informaciones</legend>
-                    <fieldset class="inscripcion__otras">
-                        <legend>¿Has hecho otros cursos con nosotros?</legend>
-                        <input type="radio" name="cursosnosotros" value="si"> Si
-                        <input type="radio" name="cursosnosotros" value="no"> No
+                    <fieldset class="inscripcion__form--otras-comentarios">
+                        <legend>¿Has hecho otros cursos con nosotros?<sup> *</sup></legend>
+                    <ul>
+                        <li>
+                            <input type="radio" id="si" name="cursosnosotros" value="si">
+                            <label for="si">Si</label>
+                        </li>
+                        <li>
+                            <input type="radio" id="no" name="cursosnosotros" value="no">
+                            <label for="no">No</label>
+                        </li>
+                    </ul>
                     </fieldset>
-                    <p>¿Quieres compartir o preguntar algo?</p>
-
+                    <p>¿Quieres comentar o preguntar algo?</p>
+                    <textarea name="comentarios" id="comentarios"></textarea>
                 </fieldset>
-            </form>
-
+                <fieldset class="inscripcion__form--metodopago">
+                    <legend>Elije una método de pago <sup>*</sup></legend>
+                    <ul>
+                        <li>
+                            <input type="radio" id="transferencia" name="metodopago" value="transferencia">
+                            <label for="transferencia">Transferencia</label>
+                        </li>
+                        <li>
+                            <input type="radio" id="tarjeta" name="metodopago" value="tarjeta">
+                            <label for="tarjeta">Tarjeta de débito / crédito</label>
+                        </li>
+                        <li>
+                            <input type="radio" id="efectivo" name="metodopago" value="efectivo">
+                            <label for="efectivo">En Efectivo</label>
+                        </li>
+                    </ul>
+                </fieldset>
+            
         </article>
+         
+            <p class="inscripcion__form--proteccion">INFORMACIÓN SOBRE PROTECCIÓN DE DATOS DE <span>EL TALLER</span>. <span>Finalidades</span>: recogida de datos 
+                para la inscripción como socio del interesado. <span>Legitimación</span>: Consentimiento del interesado. 
+                <span>Destinatarios</span>: No están previstas cesiones de datos a terceros, excepto obligación legal.
+                 <span>Derechos</span>: Puede retirar su consentimiento en cualquier momento, así como acceder, rectificar, 
+                 suprimir sus datos y otros derechos dirigiéndose a <a href="mailto:info@eltaller.es" title="Enviar correo electrónico" class="inscripcion__form--link">info@eltaller.es</a>.
+                  <span>Información Adicional</span>: Puede ampliar la información en el enlace de <a href="#" title="Aviso Legal" class="inscripcion__form--link">Aviso Legal</a> y 
+                  <a href="#" title="Política de privacidad" class="inscripcion__form--link">Política de privacidad</a>.</p>
+                  <ul class="inscripcion__form--privacidad">
+                      <li>
+                        <input type="checkbox" id="aceptar" name="aceptar" value="aceptar" required>
+                        <label for="aceptar">He leído y acepto la <a href="#" title="Política de privacidad" class="inscripcion__form--link">Política de privacidad</a><sup>*</sup></label>
+                      </li>
+                      <li>
+                        <input type="submit" value="Inscribirme" class="inscripcion__form--boton">
+                        <label for="aceptar" class="inscripcion__form--label"></label>
+                      </li>
+                  </ul>
+        </form>
         </section>
 
     </main>

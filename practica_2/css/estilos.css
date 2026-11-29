@@ -313,7 +313,8 @@ table {
     border-bottom: 1px dotted;
 }
 .seccion__parrafo--final-link:hover,
-.cursos__img--piefoto-link:hover{
+.cursos__img--piefoto-link:hover,
+.inscripcion__form--link:hover{
     color: #6BDEC8;
     border-bottom: 1px solid;
 }
@@ -393,62 +394,128 @@ td:last-child[colspan]{
     margin-left: 25%;
     font-size: 0.7rem;
 }
-form{
-    margin: 0 0 2em 25%;
-    max-width: 50%;
+
+.inscripcion__form {
+    margin: 0 auto 2em auto;
+    max-width: 60%;
     font-size: 0.7em;
 }
-.form__detalles{
+
+/* Estilo unificado para los 3 fieldsets principales */
+.inscripcion__form--detalles,
+.inscripcion__form--otras,
+.inscripcion__form--metodopago {
     border: 1px solid #000000;
     padding: 15px;
-    column-gap: 0.5em;
-    row-gap:0.4em;
-    margin: 0 auto;
+    margin-bottom: 1.5em;
 }
-legend{
+
+/* Fieldset interior de la pregunta Sí/No*/
+.inscripcion__form--otras-comentarios {
+    border: 1px solid #ccc; 
+    padding: 10px;
+    margin-bottom: 1em;
+}
+
+legend {
     font-weight: 700;
     font-size: 1.3em;
 }
-.form__detalles ul{
+
+/* Listas limpias y con altura automática */
+.inscripcion__form ul {
     list-style-type: none;
-    padding:1em 0 0 0;
+    padding: 0.5em 0 0 0;
+    margin: 0;
+    display: flow-root; 
 }
-.form__detalles ul{
-    clear: both;
-    height:1.429em;
 
+/* --- SECCIÓN 1: DETALLES (2 columnas) --- */
+.inscripcion__form--detalles ul{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1.5em;
+    row-gap: 0.8em;
 }
-.inscripcion__form label,
-.inscripcion__form input,
-.inscripcion__form select{
-    width: 15.286em;
-  
-}
-.inscripcion__form li:nth-child(odd){
-    display:block;
-    float:left;
-    clear:left;
-}  
-.inscripcion__form li:nth-child(even){
-    display:block;
-    float:right;
-    clear:right;
-} 
-.form__detalles input[type="text"],
-.form__detalles input[type="email"],
-.form__detalles input[type="radio"],
-.form__detalles input[type="tel"],
-.form__detalles input[type="date"],
-.form__detalles select{
+.inscripcion__form--detalles label,
+.inscripcion__form--detalles input, 
+.inscripcion__form--detalles select {
+    width: 100%;
+    border-radius: 0;
+    box-sizing: border-box;
     display: block;
+    height: 2.5em;
 }
-.form__detalles input[type="radio"]{
-    clear: both;
-    overflow: auto;
-    width: 1.5em;  
+.inscripcion__form--detalles select{
+    background-color: #FFFFFF;
+}
+
+/* --- SECCIÓN 2 y 3: BOTONES DE RADIO --- */
+.inscripcion__form--otras-comentarios li,
+.inscripcion__form--metodopago li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5em;
+}
+
+.inscripcion__form--otras-comentarios input[type="radio"],
+.inscripcion__form--metodopago input[type="radio"] {
+    width: auto;
+    margin-right: 0.5em;
+}
+
+.inscripcion__form--otras-comentarios label,
+.inscripcion__form--metodopago label,
+.inscripcion__form--proteccion label {
+    width: auto;
+}
+
+/* --- TEXTAREA --- */
+.inscripcion__form--otras textarea {
+    width: 100%;
+    height: 8em;
+    border-radius: 0;
+    box-sizing: border-box;
+    resize: vertical;
+}
+.inscripcion__form--proteccion,
+.inscripcion__form--privacidad{
+    font-size: 0.7rem;
+    line-height: 1.714em;
+    margin: 0.5em auto 0 auto;
+    max-width: 60%;
+    
+}
+span{
+    font-weight: 700;
+}
+.inscripcion__form--link{
+    text-decoration: none;
+    color: #942C0B;
+    border-bottom: 1px dotted;
+}
+.inscripcion__form--proteccion input[type="checkbox"],
+.inscripcion__form--privacidad input[type="submit"] {
+    width: auto;
+    margin:0.2em 0 0 0;
+}
+.inscripcion__form--proteccion label{
+    width: auto;
+    line-height: 1.714em;
 
 }
-.inscripcion__otras{
-    border: 1px solid #000000;
-    padding: 15px;
+.inscripcion__form--boton{
+    display: block;
+    
+    margin: 2em auto 2em auto;
+    padding: 0.5em 1em;
+    font-size: 1rem;
+    background-color: #942C0B;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+}
+.inscripcion__form--boton:hover{
+    background-color: #6BDEC8;
+    color: #942C0B;
 }
