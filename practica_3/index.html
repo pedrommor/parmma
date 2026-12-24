@@ -10,7 +10,7 @@
     
 <header class="cab">
     <nav class="cab__menu">
-        <h1 class="cab__menu--titulo"><a class="cab__menu--link" href="index.html"><span class="cab__menu--titulo-ia">IA</span> al día</a></h1>
+        <h1 class="cab__menu--titulo"><a class="cab__menu--link" href="index.html">IA<span class="cab__menu--titulo-ia"> al día</span></a></h1>
         <ul class="cab__menu--lista">
             <li class="cab__menu--lista-item"><a class="cab__menu--lista-link" href="aplicaciones.html">aplicaciones</a></li>
             <li class="cab__menu--lista-item"><a class="cab__menu--lista-link" href="#">noticias</a></li>
@@ -19,8 +19,11 @@
     </nav>
 </header>
 <div class="container__hero">
- <img class="container__hero--img" alt="Imagen cabecera ia">
+ <picture class="container__hero--img">
+    <source media="(min-width: 450px)" srcset="img/bg-hero-home-m.jpg">
+    <img class="container__hero--img" src="/img/bg-hero-home.jpg" alt="Imagen cabecera">
  <h2 class="container__hero--titulo">Noticias y recursos sobre inteligencia artificial</h2>
+ </picture>
 </div>
 <main class="principal">
     <section class="principal__seccion">
@@ -30,39 +33,39 @@
                  que imiten la inteligencia humana para realizar tareas y que pueden mejorar a medida que van recopilando información.
             </p>
             <p class="principal__seccion--primerpost-parrafo">
-                En IA al día encontrarás información esencial sobre esta disciplina y el debate que su uso origina.
+                En <span class="principal__seccion--primerpost-negrita">IA al día</span> encontrarás información esencial sobre esta disciplina y el debate que su uso origina.
             </p>
         </article>
         <h2 class="principal__seccion--titulopost">Al día</h2>
         <article class="principal__seccion--segundopost">
             <img class="principal__seccion--segundopost-img" src="./img/n-geoffrey-hinton.jpg" alt="Imagen Geoffrey Hinton">
             <figcaption><time datetime="2023-05-02">02-05-2023</time></figcaption>
-            <h3 class="segundopost__img--titulo">Geoffrey Hinton advierte de los peligros de la IA</h3>
-            <p class="segundopost__img-parrafo">
+            <h3 class="post__img--titulo">Geoffrey Hinton advierte de los peligros de la IA</h3>
+            <blockquote class="segundopost__img-parrafo">
                 Geoffrey Hinton, uno de los pioneros de la inteligencia artificial, se une a las voces críticas que alertan sobre los peligros de la IA y defiende
                  que los científicos deben colaborar en el control de esta tecnología…
-            </p>
-            <p>> <a class="segundopost__img-link" href="#">leer más</a></p>
+            </blockquote>
+            <p><a class="post__img-link" href="#">> leer más</a></p>
         </article>
-        <article class="principal__seccion--tercerpost">
+        <article class="principal__seccion--tercerpost">            
             <img class="principal__seccion--tercerpost-img" src="./img/n-ue-ia.jpg" alt="Imagen Parlamento Europeo">
             <figcaption><time datetime="2023-04-20">02-05-2023</time></figcaption>
-            <h3 class="segundopost__img--titulo">Bruselas prepara la ley de IA para regular su avance</h3>
-            <p class="segundopost__img-parrafo">
+            <h3 class="post__img--titulo">Bruselas prepara la ley de IA para regular su avance</h3>
+            <blockquote class="segundopost__img-parrafo">
                 Una propuesta de ley de Inteligencia Artificial se está negociando en estos momentos en el Parlamento Europeo. La ley pretende proteger a los 
                 consumidores que usen o sean objeto de sistemas de IA…
-            </p>
-            <p>> <a class="segundopost__img-link" href="#">leer más</a></p>
+            </blockquote>
+            <p><a class="post__img-link" href="#">> leer más</a></p>
         </article>
         <article class="principal__seccion--cuartopost">
             <img class="principal__seccion--cuartopost-img" src="./img/n-despacho42-post.jpg" alt="Imagen podcast despacho 42">
-            <figcaption><time datetime="2023-05-02">23-02-2023</time></figcaption>
-            <h3 class="segundopost__img--titulo">Despacho 42: Inteligencia artificial y arte</h3>
-            <p class="segundopost__img-parrafo">
-                En el podcast Despacho 42 de 23 de febrero, el profesor César Córcoles y la profesora Susanna Tesconi conversan sobre IA y arte con Andrés Burbano, 
+            <figcaption><time datetime="2023-02-23">23-02-2023</time></figcaption>
+            <h3 class="post__img--titulo">Despacho 42: Inteligencia artificial y arte</h3>
+            <blockquote class="segundopost__img-parrafo">
+                En el podcast Despacho 42 de <time datetime="2023-02-23"></time>23 de febrero, el profesor César Córcoles y la profesora Susanna Tesconi conversan sobre IA y arte con Andrés Burbano, 
                 profesor de los estudios de Artes y Humanidades de la UOC…
-            </p>
-            <p>> <a class="segundopost__img-link" href="despacho-42.html">leer más</a></p>
+            </blockquote>
+            <p><a class="post__img-link" href="despacho-42.html">> leer más</a></p>
         </article>
     </section>
 </main>
@@ -70,11 +73,8 @@
     <nav class="pie__menu">
         <ul class="pie__menu--listanosotros">
             <li class="pie__menu--listanosotros-item"><a class="pie__menu--listanosotros-link" href="#">Sobre nosotros</a></li>
-            <li class="pie__menu--listanosotros-item">·</li>
             <li class="pie__menu--listanosotros-item"><a class="pie__menu--listanosotros-link" href="#">Aviso legal</a></li>
-            <li class="pie__menu--listanosotros-item">·</li>
             <li class="pie__menu--listanosotros-item"><a class="pie__menu--listanosotros-link" href="#">Política de privacidad</a></li>
-            <li class="pie__menu--listanosotros-item">·</li>
             <li class="pie__menu--listanosotros-item"><a class="pie__menu--listanosotros-link" href="#">Política de cookies</a></li>
         </ul>
         <ul class="pie__menu--redes">
