@@ -52,7 +52,7 @@ body{
 }
 
 .cab{
-    height: 13vh;
+    min-height: 13vh;
     margin: 2em 0 0 15%;
     
 }
@@ -96,7 +96,7 @@ body{
 }
 
 .container__hero{
-    max-width: 100%;
+    width: 100%;
     height: 45vh;
     position: relative;
 }
@@ -128,6 +128,7 @@ body{
 .principal__seccion{
     display: grid;
     grid-template-columns:repeat(3, 1fr);
+    column-gap: 2em;
 }
 .principal__seccion--titulopost{
     text-align: center;
@@ -146,18 +147,11 @@ body{
     font-weight: 700;
 }
 
-.principal__seccion--segundopost,
-.principal__seccion--tercerpost,
-.principal__seccion--cuartopost{
-    max-width: 75%;
-    max-height: 75%;
-}
-
 .principal__seccion--segundopost-img,
 .principal__seccion--tercerpost-img,
 .principal__seccion--cuartopost-img{
    max-width: 100%;
-   aspect-ratio: 4/4;
+   aspect-ratio: 1/1;
    object-fit: cover;
    /*overflow: hidden;*/
   
@@ -215,4 +209,86 @@ figcaption{
     margin: 0 0 0 15%;
     font-size: .8em;
     line-height: 1.173rem;
+}
+/*RWD - movil - tablet*/
+@media (max-width:600px), (min-width:700px) {
+    body{
+        margin:1em 0 0 0; 
+    }
+    .cab{
+        text-align: center;
+        margin: 0;
+    }
+    .cab__menu{
+        padding: 5%;
+    }
+    .cab__menu--lista{
+        margin: 1em 0 0 0;
+    }
+    .cab__menu--lista-item{
+        display:block;
+        margin:0;
+        text-align: center;
+        line-height: 1.173rem;
+    }
+    .container__hero{
+        height: 35vh;
+    }
+    .container__hero--titulo{
+        font-size:3em ;
+    }
+    .principal{
+        margin:0;
+        width: 100%;
+    }
+    .principal__seccion{
+        max-width: 100%;
+        row-gap: 2em;
+        margin:0 2em 2em 2em;
+    }
+    .principal__seccion--primerpost{
+        width: 100%;    
+    }
+    .principal__seccion--primerpost-parrafo{
+        margin: 0 0 0.5em 0.5em;  
+
+    }
+    .pie{
+        text-align: center;
+        padding:5%;
+    }
+    .pie__menu{
+        margin:0;
+    }
+
+    .pie__menu--listanosotros-item{
+        display: block;
+        line-height: 1.173rem;
+    }
+   .pie__menu .pie__menu--listanosotros-item:not(:last-child)::after{
+
+    content: none;
+   }
+   .pie__parrafo-copy,
+   .pie__parrafo-author{
+    margin: 0;
+    font-size: .7em;
+    line-height: 1.173rem;
+    }
+}
+/*RWD - Móvil*/
+@media(max-width:600px){
+    .container__hero--titulo{
+        font-size:2em ;
+    }
+    .principal__seccion--primerpost-parrafo{
+        margin: 0 0 0.5em -0.5em;  
+    }
+    .principal__seccion{
+        max-width: 100%;
+        display:grid;
+        grid-template-columns: 1fr;
+        row-gap: 2em;
+        margin:0 2em 2em 2em;
+    }
 }
