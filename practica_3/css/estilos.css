@@ -306,16 +306,24 @@ figcaption{
 .principal__apps--seccion{
     display:grid;
     grid-template-columns: repeat(3, 1fr);
-    background-color: #F4F6F7;
-    column-gap: 3em;
+    column-gap: 2em;
     padding: 1em;
 }
-.seccion__post .post__def--termino{
+.seccion__post{
+    margin: 1em;
+    padding:2em;
+    background-color: #F4F6F7;
+}
+.post__def--termino{
     font-weight: 700;
+    font-size: 1.4em;
     margin-bottom: 0.5em;
 }
 .post__def--termino-sitio{
     color:#DE2333;
+    text-transform: uppercase;
+    font-size:0.7em;
+    font-weight: 700;
 }
 .post__def--termino-link{
     text-decoration:none;
