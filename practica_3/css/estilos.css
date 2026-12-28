@@ -290,14 +290,17 @@ figcaption{
     }
 }
 /*Aplicaciones*/
-.cab__apps{
+.cab__apps,
+.cab__cine{
     margin: 2em 0 0 0;    
     border-bottom: 0.3em solid #F4F6F7;
 }
-.cab__apps--menu{
+.cab__apps--menu,
+.cab__cine--menu{
     margin: 2em 0 0 15%;
 }
-.principal__apps--titulo{
+.principal__apps--titulo,
+.principal__cine--titulo{
     text-align: center;
     font-size:1.8rem;
     font-weight: 700;
@@ -333,6 +336,59 @@ figcaption{
 
     color: rgb(0, 0, 0);
 }
-/*article{
-    margin: 1em;
-}*/
+/* RWD - Móvil - Tablet*/
+@media (max-width:600px), (max-width:800px) {
+   
+    .cab__apps--menu{
+        text-align: center;
+        margin:0 0 1em 0;
+        
+    }
+    .principal__apps{
+        margin: 0;
+        width: 100%;
+    }
+    .principal__apps--seccion{
+        display:grid;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 2em;
+        padding: 1em;   
+    }
+}
+@media (max-width:600px){
+
+    .principal__apps--seccion{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
+/*en el cine*/
+.principal__cine{
+ margin:0 15% 0 15%;
+ 
+    
+}
+.principal__cine--seccion{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 2em;
+    padding:2em;
+}
+.principal__cine--seccion-post{
+    background-color: #F4F6F7;
+}
+.post__cine--video{
+
+    aspect-ratio: 16/9;
+}
+.post__cine--caption{
+    font-size: 0.9em;
+    padding: 0.5em;
+}
+.post__cine--caption-titulo{
+    font-style: italic;
+    font-size: 0.9em;
+    font-weight: 700;
+}
+
+
