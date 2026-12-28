@@ -82,12 +82,14 @@ body{
     font-weight: 700;
 }
 .cab__menu--link,
-.cab__menu--lista-link{
+.cab__menu--lista-link,
+.cab__menu--lista-linkactivo{
     text-decoration: none;
     color: inherit;
 }
 .cab__menu--link:hover,
-.cab__menu--lista-link:hover{
+.cab__menu--lista-link:hover,
+.cab__menu--lista-linkactivo{
     opacity: 0.5;
 }
 
@@ -228,6 +230,10 @@ figcaption{
         text-align: center;
         line-height: 1.173rem;
     }
+    .cab__menu--lista-linkactivo{
+        opacity: 0.5;
+        text-decoration: none;
+    }
     .container__hero{
         height: 35vh;
     }
@@ -299,6 +305,7 @@ figcaption{
 .cab__cine--menu{
     margin: 2em 0 0 15%;
 }
+
 .principal__apps--titulo,
 .principal__cine--titulo{
     text-align: center;
@@ -344,6 +351,10 @@ figcaption{
         margin:0 0 1em 0;
         
     }
+    .cab__menu--lista-linkactivo{
+        opacity: 0.5;
+        text-decoration: none;
+    }
     .principal__apps{
         margin: 0;
         width: 100%;
@@ -356,7 +367,6 @@ figcaption{
     }
 }
 @media (max-width:600px){
-
     .principal__apps--seccion{
         display: grid;
         grid-template-columns: 1fr;
@@ -364,9 +374,7 @@ figcaption{
 }
 /*en el cine*/
 .principal__cine{
- margin:0 15% 0 15%;
- 
-    
+    margin:0 15% 0 15%;
 }
 .principal__cine--seccion{
     display: grid;
@@ -378,7 +386,6 @@ figcaption{
     background-color: #F4F6F7;
 }
 .post__cine--video{
-
     aspect-ratio: 16/9;
 }
 .post__cine--caption{
@@ -391,4 +398,18 @@ figcaption{
     font-weight: 700;
 }
 
+@media(max-width:800px), {
+    .cab__cine--menu{
+        text-align: center;
+        margin:0;
+    }
+    .cab__menu--lista-linkactivo{
+        opacity: 0.5;
+        text-decoration: none;
+    }  
+    .principal__cine--seccion{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
 
