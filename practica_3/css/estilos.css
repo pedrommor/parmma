@@ -59,12 +59,11 @@ body{
 .cab__menu{
     color: #000000;
 }
-.cab__menu--titulo{
+.cab__menu--titulo,
+.cab__cine--titulo{
     font-weight: 700;
     font-size: 1.8rem;
     letter-spacing: 0.1rem;
-    
-    /*gap: 0.2rem;*/
 }
 .cab__menu--titulo-ia{
   
@@ -82,17 +81,17 @@ body{
     font-weight: 700;
 }
 .cab__menu--link,
-.cab__menu--lista-link,
-.cab__menu--lista-linkactivo{
+.cab__menu--lista-link{
     text-decoration: none;
     color: inherit;
 }
 .cab__menu--link:hover,
-.cab__menu--lista-link:hover,
-.cab__menu--lista-linkactivo{
-    opacity: 0.5;
+.cab__menu--lista-link:hover{
+    color: rgba(0, 0, 0, 0.5);
 }
-
+.cab__menu--lista-linkactivo{
+    color: rgb(222, 35, 51);
+}
 .container__hero{
     width: 100%;
     height: 45vh;
@@ -152,8 +151,6 @@ body{
    max-width: 100%;
    aspect-ratio: 1/1;
    object-fit: cover;
-   /*overflow: hidden;*/
-  
 }
 figcaption{
     font-size: 0.9em;
@@ -233,7 +230,7 @@ figcaption{
         line-height: 1.173rem;
     }
     .cab__menu--lista-linkactivo{
-        opacity: 0.5;
+    
         text-decoration: none;
     }
     .container__hero{
@@ -299,13 +296,11 @@ figcaption{
 }
 /*Aplicaciones*/
 .cab__apps,
-.cab__cine,
 .cab__despacho{
     margin: 2em 0 0 0;    
     border-bottom: 0.3em solid #F4F6F7;
 }
 .cab__apps--menu,
-.cab__cine--menu,
 .cab__despacho--menu{
     margin: 2em 0 0 15%;
 }
@@ -356,7 +351,6 @@ figcaption{
         
     }
     .cab__menu--lista-linkactivo{
-        opacity: 0.5;
         text-decoration: none;
     }
     .principal__apps{
@@ -377,6 +371,18 @@ figcaption{
     }
 }
 /*en el cine*/
+.cab__cine--titulo{
+    margin: 1em 0 0 15%;
+}
+.cab__cine--menu-lista{
+    margin:0 0 0 15%;
+}
+.cab__cine--menu{
+    position:sticky;
+    top:0;
+    background-color: #FFFFFF;
+    border-bottom: 0.3rem solid #F4F6F7;
+}
 .principal__cine{
     margin:0 15% 0 15%;
 }
@@ -403,13 +409,17 @@ figcaption{
     font-weight: 700;
 }
 
-@media(max-width:800px), {
+@media(max-width:800px) {
+    .cab__cine,
     .cab__cine--menu{
         text-align: center;
-        margin:0 0 1em 0;
+        position:initial;
+    }
+    .cab__cine--titulo,
+    .cab__cine--menu-lista{
+        margin: 0 0 1rem 0;
     }
     .cab__menu--lista-linkactivo{
-        opacity: 0.5;
         text-decoration: none;
     }  
     .principal__cine{
@@ -465,15 +475,13 @@ figcaption{
 .seccion__post--titulo{
     font-weight: 700;
     font-size: 1.5rem;
-    margin:1.5rem 0 1.5rem 0;
-    
+    margin:1.5rem 0 1.5rem 0;  
 }
 .seccion__post--titulosecundario,
 .listaord__titulo{
     font-weight: 700;
     font-size: 1.2rem;
-    margin:1.2rem 0 1.5rem 0;
-    
+    margin:1.2rem 0 1.5rem 0;    
 }
 .seccion__post--listaord{
     list-style:none;
@@ -498,7 +506,7 @@ figcaption{
     font-style: italic;
     font-weight: 700;
 }
-.seccion__post--listaord +.seccion__post--parrafo{
+.seccion__post--listaord + .seccion__post--parrafo{
     font-size:0.9rem;
     margin:0 0 2rem 0;
 }
@@ -591,33 +599,30 @@ figcaption{
     color: rgb(222, 35, 51);
     font-weight: 700;
 }
+
 .principal__despacho--aside{
-    grid-column: 3;
-    display:grid;
-    grid-template-columns: 35% 1fr;
-    align-items: center;
-    align-content: start;
-    
-    margin:0;
+    width: 70%;
+    margin:1rem 0 1rem 5rem;
 }
 .principal__despacho--aside-titulo{
-    grid-column: 1 / -1;
     font-weight: 700;
-    text-align: center;
     font-size:2.2rem;
-    margin: 0 0 0.5rem 0;
+    margin: 0 0 1.5rem 0;
 }
+
 .principal__despacho--aside-img{
-    width:50%;
-    aspect-ratio: 1/1;
+    width:40%;
     border-radius: 50%;
     object-fit: cover;
-    margin: 0 0 0 3rem;
+  
+    
 }
 .principal__despacho--aside-info{
-    display: flex;
-    flex-direction: column;
-    gap:0.25rem;
+    display:flex;
+    flex-direction:row;
+    border-bottom: 1px dotted rgb(0, 0, 0);
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
     
 }
 .principal__despacho--aside-titular{
@@ -625,8 +630,10 @@ figcaption{
     font-weight: 700;
     font-size:0.9rem;
     line-height: 1rem;
-    margin:0;
+    margin:0 0 0.25rem 2rem;
+    
 }
 .principal__despacho--aside-fecha{
     font-size: 0.7rem;
+    margin-left:2rem;
 }
