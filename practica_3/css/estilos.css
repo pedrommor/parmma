@@ -637,3 +637,48 @@ figcaption{
     font-size: 0.7rem;
     margin-left:2rem;
 }
+/* RWD - tablet*/
+@media (max-width:800px){
+    .cab__despacho--menu{
+        text-align: center;
+        margin:0;
+    }
+    .cab__despacho--menu .cab__menu--titulo,
+    .cab__despacho--menu .cab__menu--lista{
+        margin:1rem 0 1rem 0;
+    }
+    .principal__despacho{
+       display:block;
+       margin: 0 2rem 0 2rem;
+    }
+    .principal__despacho--nav{
+        margin: 1rem 0 1rem 0;
+    }
+}
+@media(max-width:500px){
+    .seccion__post--logo{
+        display:block;
+        margin:0;
+    }
+    .principal__despacho--aside{
+        width: 100%;
+        margin: 1rem 0 1rem 0;
+    }
+    .post__logo--img{
+        width: 30%;
+        margin:0;
+    }
+    .post__logo--titulo{
+        font-size:1.7rem;
+    }
+    .post__logo--parrafo{
+        font-size: 0.8rem;
+        line-height: 1.173rem;
+    }
+    .post__logo--titulo-fecha{
+        font-size:1.3rem;
+    }
+    .post__logo--lista{
+        line-height: 1.173rem;
+    }
+}
