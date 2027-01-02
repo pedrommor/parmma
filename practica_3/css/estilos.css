@@ -397,6 +397,8 @@ figcaption{
     background-color: #F4F6F7;
 }
 .post__cine--video{
+    width: 100%;
+    border:0;
     aspect-ratio: 16/9;
 }
 .post__cine--caption{
